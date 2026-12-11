@@ -34,8 +34,7 @@ Parameter search: `src/tune.py` (grid search on the train split, lowest MAE).
 ## 4. How to run
 ```bash
 # 1) get the code and the data
-git clone https://github.com/<your-user>/COM404-CV039-Laith-Almarsoumi.git
-cd COM404-CV039-Laith-Almarsoumi
+git clone https://github.com/238100012822-lgtm/COM404-CV039-Laith-Almarsoumi.git
 git clone https://github.com/Shenggan/BCCD_Dataset.git
 pip install -r requirements.txt
 
